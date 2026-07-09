@@ -1,0 +1,1 @@
+# Create an AI gent that I can connect my whatsapp to and tell it to access the scholarship and opportunities group and let it apply automatically for me and let me know whenever it needs something speific that it doesn't have
